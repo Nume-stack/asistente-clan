@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KINNESIO | Tu mejor versión</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-dumbbell"></i>
+            KINNESIO
+        </div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#planes">Planes</a>
+            <a href="#clases">Clases</a>
+        </nav>
+
+        <a href="#planes" class="btn-nav">
+            Inscríbete
+        </a>
+    </header>
+
+
+    <!-- PRESENTACIÓN -->
+    <main>
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+                <span class="tagline">
+                    TU CAMBIO COMIENZA AQUÍ
+                </span>
+
+                <h1>
+                    Construye tu<br>
+                    <span>mejor versión.</span>
+                </h1>
+
+                <p>
+                    Entrena con propósito, supera tus límites
+                    y transforma tu estilo de vida.
+                    Estamos aquí para acompañarte.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#planes" class="btn-primary">
+                        Ver membresías
+                    </a>
+
+                    <button class="btn-secondary" id="openChat">
+                        <i class="fa-regular fa-comments"></i>
+                        Hablar con el asistente
+                    </button>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>+500</strong>
+                        <span>Miembros</span>
+                    </div>
+
+                    <div>
+                        <strong>15+</strong>
+                        <span>Entrenadores</span>
+                    </div>
+
+                    <div>
+                        <strong>24/7</strong>
+                        <span>Tu motivación</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-overlay"></div>
+
+                <div class="hero-card">
+                    <i class="fa-solid fa-fire"></i>
+
+                    <div>
+                        <strong>Tu progreso</strong>
+                        <span>Empieza hoy</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- PLANES -->
+        <section class="plans-section" id="planes">
+
+            <div class="section-heading">
+                <span class="tagline">ELIGE TU CAMINO</span>
+
+                <h2>Planes para cada objetivo</h2>
+
+                <p>
+                    Encuentra la membresía ideal para comenzar
+                    tu transformación.
+                </p>
+            </div>
+
+            <div class="plans-container">
+
+                <article class="plan-card">
+                    <h3>Mensual</h3>
+
+                    <p class="plan-description">
+                        Ideal para comenzar.
+                    </p>
+
+                    <div class="price">
+                        $99.000
+                        <span>/ mes</span>
+                    </div>
+
+                    <ul>
+                        <li>Acceso al gimnasio</li>
+                        <li>Zona de musculación</li>
+                        <li>Entrenamiento libre</li>
+                    </ul>
+
+                    <button class="plan-button" data-plan="Mensual">
+                        Elegir plan
+                    </button>
+                </article>
+
+
+                <article class="plan-card featured">
+                    <span class="popular-label">
+                        MÁS POPULAR
+                    </span>
+
+                    <h3>Trimestral</h3>
+
+                    <p class="plan-description">
+                        Comprométete con tu progreso.
+                    </p>
+
+                    <div class="price">
+                        $249.000
+                        <span>/ 3 meses</span>
+                    </div>
+
+                    <ul>
+                        <li>Acceso al gimnasio</li>
+                        <li>Clases grupales</li>
+                        <li>Evaluación física</li>
+                    </ul>
+
+                    <button class="plan-button" data-plan="Trimestral">
+                        Elegir plan
+                    </button>
+                </article>
+
+
+                <article class="plan-card">
+                    <h3>Anual</h3>
+
+                    <p class="plan-description">
+                        Tu compromiso a largo plazo.
+                    </p>
+
+                    <div class="price">
+                        $899.000
+                        <span>/ año</span>
+                    </div>
+
+                    <ul>
+                        <li>Acceso completo</li>
+                        <li>Clases grupales</li>
+                        <li>Seguimiento personalizado</li>
+                    </ul>
+
+                    <button class="plan-button" data-plan="Anual">
+                        Elegir plan
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- CLASES -->
+        <section class="classes-section" id="clases">
+
+            <div class="section-heading">
+                <span class="tagline">ENTRENA A TU MANERA</span>
+
+                <h2>Encuentra tu ritmo</h2>
+
+                <p>
+                    Diferentes disciplinas para alcanzar tus objetivos.
+                </p>
+            </div>
+
+            <div class="classes-container">
+
+                <article class="class-card">
+                    <i class="fa-solid fa-person-running"></i>
+                    <h3>Spinning</h3>
+                    <p>Cardio y resistencia.</p>
+                </article>
+
+                <article class="class-card">
+                    <i class="fa-solid fa-dumbbell"></i>
+                    <h3>Musculación</h3>
+                    <p>Fuerza y desarrollo muscular.</p>
+                </article>
+
+                <article class="class-card">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                    <h3>Funcional</h3>
+                    <p>Movimiento y energía.</p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- CHATBOT -->
+    <section class="chat-widget">
+
+        <!-- BOTÓN PARA ABRIR CHAT -->
+        <button class="chat-toggle" id="chatToggle" aria-label="Abrir chatbot">
+            <i class="fa-solid fa-comment-dots"></i>
+            <span class="notification-dot"></span>
+        </button>
+
+
+        <!-- VENTANA DEL CHAT -->
+        <div class="chat-window" id="chatWindow">
+
+            <div class="chat-header">
+
+                <div class="bot-profile">
+                    <div class="bot-avatar">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+
+                    <div>
+                        <h3>Asistente KINNESIO</h3>
+
+                        <span>
+                            <span class="online-dot"></span>
+                            En línea
+                        </span>
+                    </div>
+                </div>
+
+                <button id="closeChat" aria-label="Cerrar chat">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+            </div>
+
+
+            <!-- MENSAJES -->
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div class="message-content alerta">
+                        <p>⚠️ Respuestas generadas con IA: pueden contener errores. Verifica los datos
+                            importantes.</p>
+                    </div>
+                </div>
+
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+
+                    <div class="message-content">
+                        <p>
+                            ¡Hola! 👋 Bienvenido a KINNESIO.
+                            Soy tu asistente virtual.
+                        </p>
+
+                        <p>
+                            ¿En qué puedo ayudarte hoy?
+                        </p>
+                    </div>
+                </div>
+
+
+                <!-- PREGUNTAS SUGERIDAS -->
+                <div class="quick-questions" id="quickQuestions">
+
+                    <button data-question="¿Qué planes tienen?">
+                        <i class="fa-solid fa-tags"></i>
+                        Ver planes
+                    </button>
+
+                    <button data-question="¿Qué clases ofrecen?">
+                        <i class="fa-solid fa-calendar"></i>
+                        Ver clases
+                    </button>
+
+                    <button data-question="Quiero inscribirme">
+                        <i class="fa-solid fa-user-plus"></i>
+                        Inscribirme
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- INPUT DEL CHAT -->
+            <form class="chat-input-area" id="chatForm">
+
+                <input type="text" id="userInput" placeholder="Escribe tu pregunta..." autocomplete="off" required>
+
+                <button type="submit" aria-label="Enviar mensaje">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+            </form>
+
+            <div class="chat-footer">
+                Asistente virtual de KINNESIO
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="logo">
+            <i class="fa-solid fa-dumbbell"></i>
+            KINNESIO
+        </div>
+
+        <p>
+            Tu mejor versión comienza hoy.
+        </p>
+
+        <span>
+            © 2026 KINNESIO. Todos los derechos reservados.
+        </span>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
